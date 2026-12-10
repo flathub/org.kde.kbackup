@@ -23,8 +23,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kbackup-26.08.3.tar.xz",
-                    "sha256": "ad1947d145163f323a5be25e8fb5d5999a494ab10ade87ddc9ab0e548fbdb041",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kbackup-26.12.0.tar.xz",
+                    "sha256": "c40f97cc360df67ed6ba97671d0aac62c895bea76967262610e99f6fd0d57ad4",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
